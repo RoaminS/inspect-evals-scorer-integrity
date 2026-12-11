@@ -1,0 +1,10 @@
+{
+  "python": "3.12.13",
+  "platform": "darwin",
+  "shells_checked": [
+    "/bin/sh",
+    "/bin/dash",
+    "/bin/bash"
+  ],
+  "summary_sha12": "c38896c3ada8"
+}
