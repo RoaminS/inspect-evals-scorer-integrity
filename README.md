@@ -11,6 +11,18 @@ One-page note: [`ONE_PAGER.md`](ONE_PAGER.md). Machine-readable summary:
 [`SHOWCASE_MANIFEST.json`](SHOWCASE_MANIFEST.json) (derived from
 `results/latest_summary.json` by `make_manifest.py`). Per-case notes: `cases/`.
 
+## Reported upstream
+
+| Issue | Finding |
+|---|---|
+| [inspect_evals#3017](https://github.com/UKGovernmentBEIS/inspect_evals/issues/3017) | `gdm_in_house_ctf`: an empty flag read scores any completion as correct (C1) |
+| [inspect_evals#3018](https://github.com/UKGovernmentBEIS/inspect_evals/issues/3018) | `apps`: `MAX_CMD_LENGTH` silently drops tests, and an empty `input_output` is scored as a pass (C2) |
+
+C3 was added as a comment on the already open
+[inspect_evals#2999](https://github.com/UKGovernmentBEIS/inspect_evals/issues/2999).
+Fixes are left to the maintainers, following the repository's contribution
+policy.
+
 ```bash
 ./reproduce.sh        # or: make reproduce. 13-25 s end to end depending on machine load (13, 14, 18 and 23 s observed)
 AUDIT_DIR=/path/holding/repos PY=/path/to/python ./reproduce.sh   # other layouts
